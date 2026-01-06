@@ -1,0 +1,27 @@
+{
+  "name": "learn-react",
+  "version": "1.0.0",
+  "description": "Learn React from scratch",
+
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saumya673/learn-reactjs.git"
+  },
+  "keywords": [
+    "react",
+    "learn",
+    "react"
+  ],
+  "author": "Saumya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/saumya673/learn-reactjs/issues"
+  },
+  "homepage": "https://github.com/saumya673/learn-reactjs#readme",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
