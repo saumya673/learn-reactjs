@@ -4,6 +4,8 @@
   "description": "Learn React from scratch",
 
   "scripts": {
+    "dev": "parcel index.html",
+    "build": "parcel build index.html",
     "test": "jest"
   },
   "repository": {
